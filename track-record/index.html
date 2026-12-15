@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track record | Moses Equity Group</title>
+<meta name="description" content="Deal sourcing track record: off-market deals sourced and measured results from direct-to-owner outreach to UK lettings agencies.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0B0A08;
+    --bg2:#141310;
+    --ink:#F6F4EE;
+    --ink-dim:#B9B6AC;
+    --line:rgba(246,244,238,0.14);
+    --green:#5EEB8F;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:'Space Grotesk',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 32px;}
+
+  /* nav (matches homepage) */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:22px 32px;backdrop-filter:blur(10px);
+    background:linear-gradient(180deg, rgba(11,10,8,0.85), rgba(11,10,8,0));
+  }
+  .brand{display:flex;align-items:center;gap:12px;}
+  .brand .tile{width:32px;height:32px;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;}
+  .brand .name{font-size:14px;letter-spacing:2px;text-transform:uppercase;opacity:0.85;}
+  nav{display:flex;align-items:center;gap:36px;}
+  nav a.navlink{font-size:14px;opacity:0.7;transition:opacity .2s;}
+  nav a.navlink:hover, nav a.navlink.current{opacity:1;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:12px 22px;
+    border:1px solid var(--line);border-radius:999px;font-size:13px;letter-spacing:0.4px;
+    transition:border-color .25s, background .25s;
+  }
+  .btn:hover{border-color:rgba(246,244,238,0.5);}
+  .btn.filled{background:var(--ink);color:var(--bg);border-color:var(--ink);}
+  .btn.filled:hover{background:#fff;}
+
+  .intro{padding:190px 0 40px;}
+  .label{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--ink-dim);margin-bottom:18px;}
+  h1.display{font-size:clamp(38px,5.6vw,72px);font-weight:600;line-height:1.04;letter-spacing:-2px;margin:0 0 26px;max-width:900px;}
+  h1.display em{font-style:normal;color:var(--ink-dim);}
+  p.lead{font-size:19px;line-height:1.6;color:var(--ink-dim);max-width:640px;margin:0;}
+  p.lead b{color:var(--ink);font-weight:500;}
+
+  section{position:relative;padding:70px 0;}
+  h2.display{font-size:clamp(26px,3.4vw,40px);font-weight:600;letter-spacing:-1px;line-height:1.1;margin:0 0 14px;max-width:720px;}
+  .sub{font-size:15px;color:var(--ink-dim);line-height:1.6;margin:0 0 34px;max-width:640px;}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1);}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));border:1px solid var(--line);background:var(--bg2);}
+  .stat{padding:34px 30px;border-left:1px solid var(--line);border-top:1px solid var(--line);margin:-1px 0 0 -1px;}
+  .stat .num{font-size:clamp(32px,4vw,52px);font-weight:600;letter-spacing:-1.5px;line-height:1;font-variant-numeric:tabular-nums;}
+  .stat .cap{font-size:13.5px;color:var(--ink-dim);line-height:1.5;margin-top:12px;}
+  .group-label{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--ink-dim);margin:44px 0 14px;}
+
+  .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;}
+  .panel{border:1px solid var(--line);background:var(--bg2);padding:32px;}
+  .panel h3{font-size:19px;font-weight:600;margin:0 0 8px;}
+  .panel p{font-size:14px;color:var(--ink-dim);line-height:1.6;margin:0 0 26px;}
+  .bar-row{padding:10px 0;border-top:1px solid var(--line);}
+  .bar-label{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-bottom:8px;flex-wrap:wrap;}
+  .bar-meta{color:var(--ink-dim);font-size:12.5px;}
+  .bar-track{display:flex;align-items:center;gap:10px;}
+  .bar-area{flex:1;min-width:0;}
+  .bar{height:10px;background:rgba(246,244,238,0.35);}
+  .bar.hi{background:var(--green);}
+  .bar-val{min-width:42px;text-align:right;font-size:13px;color:var(--ink-dim);font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .key{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink-dim);margin-top:18px;}
+  .key i{display:inline-block;width:14px;height:10px;background:var(--green);}
+
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--bg2);}
+  table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;}
+  th,td{padding:12px 13px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap;}
+  th{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--ink-dim);font-weight:500;}
+  td.n,th.n{text-align:right;}
+  tr:last-child td{border-bottom:none;}
+
+  .notes{font-size:14px;color:var(--ink-dim);line-height:1.7;max-width:760px;}
+  .notes li{margin-bottom:6px;}
+
+  .contact-box{border:1px solid var(--line);padding:70px 60px;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap;}
+  .contact-box h2{margin:0;max-width:560px;}
+  .contact-box .btn{white-space:nowrap;}
+  .contact-box a:not(.btn):hover{color:var(--ink);}
+
+  footer{padding:50px 0 60px;border-top:1px solid var(--line);}
+  .foot-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;}
+  .foot-brand{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--ink-dim);}
+  .foot-links{display:flex;gap:26px;font-size:13px;color:var(--ink-dim);}
+  .foot-links a:hover{color:var(--ink);}
+
+  @media (max-width:900px){
+    .wrap{padding:0 24px;}
+    nav{gap:14px;}
+    nav a.navlink{display:none;}
+    .contact-box{flex-direction:column;align-items:flex-start;padding:44px 28px;}
+    .contact-box > div{align-items:flex-start !important;width:100%;}
+  }
+  @media (max-width:600px){
+    header{padding:18px 20px;}
+    .brand .name{display:none;}
+    .wrap{padding:0 20px;}
+    .intro{padding:130px 0 20px;}
+    h1.display{letter-spacing:-1px;}
+    p.lead{font-size:16px;}
+    section{padding:50px 0;}
+    .stat{padding:26px 22px;}
+    .panel{padding:24px 20px;}
+    .contact-box{padding:32px 22px;gap:26px;}
+    .contact-box .btn{width:100%;justify-content:center;}
+    .foot-row{flex-direction:column;align-items:flex-start;}
+    .foot-links{flex-wrap:wrap;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="/">
+    <div class="tile">M</div>
+    <div class="name">Moses Equity Group</div>
+  </a>
+  <nav>
+    <a class="navlink" href="/index.html#process">Process</a>
+    <a class="navlink" href="/index.html#audience">Who we work with</a>
+    <a class="navlink" href="/clients.html">Clients</a>
+    <a class="navlink current" href="/track-record/">Track record</a>
+    <a class="btn filled" href="#contact">Get in touch</a>
+  </nav>
+</header>
+
+<div class="intro">
+  <div class="wrap">
+    <div class="label reveal">Track record</div>
+    <h1 class="display reveal">Deal sourcing, <em>measured.</em></h1>
+    <p class="lead reveal">Since September 2026, our email outreach has contacted <b>1,685</b> UK lettings agencies across <b>11</b> weekly campaigns. <b>34</b> owners replied, and <b>9</b> said they were interested in talking about a sale.</p>
+  </div>
+</div>
+
+<section id="results" style="padding-top:30px;">
+  <div class="wrap">
+    <div class="group-label reveal">Deal outcomes</div>
+    <div class="stats reveal">
+      <div class="stat"><div class="num">30+</div><div class="cap">Off-market UK SMEs sourced across HVAC, FM, renewables, construction and electrical</div></div>
+      <div class="stat"><div class="num">1</div><div class="cap">Deal taken to Heads of Terms: building services, about £2M revenue</div></div>
+    </div>
+    <div class="group-label reveal">Lettings email outreach</div>
+    <div class="stats reveal">
+      <div class="stat"><div class="num">1,685</div><div class="cap">Agencies contacted (3,114 emails sent)</div></div>
+      <div class="stat"><div class="num">34</div><div class="cap">Owner replies, a 2.0% reply rate</div></div>
+      <div class="stat"><div class="num">9</div><div class="cap">Interested owners, 0.5% of agencies contacted</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="performance">
+  <div class="wrap">
+    <div class="label reveal">Performance</div>
+    <h2 class="display reveal">Every campaign is tested and measured.</h2>
+    <p class="sub reveal">Reply rate is owner replies divided by agencies contacted. Each campaign tests a different list or source, and the results decide what runs next.</p>
+    <div class="charts">
+      <div class="panel reveal">
+        <h3>Reply rate by weekly campaign</h3>
+        <p>Oldest first.</p>
+        <div class="bar-row"><div class="bar-label"><span>Week 14</span><span class="bar-meta">358 contacted · 0 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:37.0%"></div></div><span class="bar-val">2.0%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 16</span><span class="bar-meta">166 contacted · 3 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar hi" style="width:100.0%"></div></div><span class="bar-val">5.4%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 17</span><span class="bar-meta">86 contacted · 0 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:42.6%"></div></div><span class="bar-val">2.3%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 18</span><span class="bar-meta">200 contacted · 2 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar hi" style="width:46.3%"></div></div><span class="bar-val">2.5%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 20</span><span class="bar-meta">200 contacted · 1 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar hi" style="width:27.8%"></div></div><span class="bar-val">1.5%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 21</span><span class="bar-meta">128 contacted · 3 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar hi" style="width:87.0%"></div></div><span class="bar-val">4.7%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 22</span><span class="bar-meta">78 contacted · 0 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:0.8%"></div></div><span class="bar-val">0.0%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 24</span><span class="bar-meta">123 contacted · 0 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:14.8%"></div></div><span class="bar-val">0.8%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 25</span><span class="bar-meta">121 contacted · 0 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:0.8%"></div></div><span class="bar-val">0.0%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 26</span><span class="bar-meta">125 contacted · 0 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:14.8%"></div></div><span class="bar-val">0.8%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Week 27</span><span class="bar-meta">100 contacted · 0 interested</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:0.8%"></div></div><span class="bar-val">0.0%</span></div></div>
+        <div class="key"><i></i> Produced at least one interested owner</div>
+      </div>
+      <div class="panel reveal">
+        <h3>Reply rate by lead source</h3>
+        <p>Where each campaign's contact list came from, highest reply rate first.</p>
+        <div class="bar-row"><div class="bar-label"><span>Mixed (ZoomInfo + Apify)</span><span class="bar-meta">128 contacted · 1 campaign</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:100.0%"></div></div><span class="bar-val">4.7%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Leads Finder</span><span class="bar-meta">566 contacted · 3 campaigns</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:63.8%"></div></div><span class="bar-val">3.0%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>AI-generated list</span><span class="bar-meta">86 contacted · 1 campaign</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:48.9%"></div></div><span class="bar-val">2.3%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Google Maps</span><span class="bar-meta">358 contacted · 1 campaign</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:42.6%"></div></div><span class="bar-val">2.0%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Leads Finder + Google Maps</span><span class="bar-meta">469 contacted · 4 campaigns</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:8.5%"></div></div><span class="bar-val">0.4%</span></div></div>
+<div class="bar-row"><div class="bar-label"><span>Not recorded</span><span class="bar-meta">78 contacted · 1 campaign</span></div><div class="bar-track"><div class="bar-area"><div class="bar" style="width:0.8%"></div></div><span class="bar-val">0.0%</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="log">
+  <div class="wrap">
+    <div class="label reveal">Campaign log</div>
+    <div class="table-wrap reveal">
+      <table>
+        <thead><tr><th>Campaign</th><th>Started</th><th>Lead source</th><th class="n">Contacted</th><th class="n">Replies</th><th class="n">Reply rate</th><th class="n">Interested</th><th class="n">Bounced</th><th>Status</th></tr></thead>
+        <tbody>
+<tr><td>Week 14</td><td>7 Sep 2026</td><td>Google Maps</td><td class="n">358</td><td class="n">7</td><td class="n">2.0%</td><td class="n">0</td><td class="n">17</td><td>Completed</td></tr>
+<tr><td>Week 16</td><td>7 Sep 2026</td><td>Leads Finder</td><td class="n">166</td><td class="n">9</td><td class="n">5.4%</td><td class="n">3</td><td class="n">7</td><td>Completed</td></tr>
+<tr><td>Week 17</td><td>8 Oct 2026</td><td>AI-generated list</td><td class="n">86</td><td class="n">2</td><td class="n">2.3%</td><td class="n">0</td><td class="n">35</td><td>Completed</td></tr>
+<tr><td>Week 18</td><td>12 Oct 2026</td><td>Leads Finder</td><td class="n">200</td><td class="n">5</td><td class="n">2.5%</td><td class="n">2</td><td class="n">15</td><td>Completed</td></tr>
+<tr><td>Week 20</td><td>19 Oct 2026</td><td>Leads Finder</td><td class="n">200</td><td class="n">3</td><td class="n">1.5%</td><td class="n">1</td><td class="n">11</td><td>Completed</td></tr>
+<tr><td>Week 21</td><td>27 Oct 2026</td><td>Mixed (ZoomInfo + Apify)</td><td class="n">128</td><td class="n">6</td><td class="n">4.7%</td><td class="n">3</td><td class="n">15</td><td>Paused</td></tr>
+<tr><td>Week 22</td><td>2 Nov 2026</td><td>Not recorded</td><td class="n">78</td><td class="n">0</td><td class="n">0.0%</td><td class="n">0</td><td class="n">13</td><td>Completed</td></tr>
+<tr><td>Week 24</td><td>16 Nov 2026</td><td>Leads Finder + Google Maps</td><td class="n">123</td><td class="n">1</td><td class="n">0.8%</td><td class="n">0</td><td class="n">9</td><td>Completed</td></tr>
+<tr><td>Week 25</td><td>23 Nov 2026</td><td>Leads Finder + Google Maps</td><td class="n">121</td><td class="n">0</td><td class="n">0.0%</td><td class="n">0</td><td class="n">13</td><td>Paused</td></tr>
+<tr><td>Week 26</td><td>30 Nov 2026</td><td>Leads Finder + Google Maps</td><td class="n">125</td><td class="n">1</td><td class="n">0.8%</td><td class="n">0</td><td class="n">17</td><td>Paused</td></tr>
+<tr><td>Week 27</td><td>7 Dec 2026</td><td>Leads Finder + Google Maps</td><td class="n">100</td><td class="n">0</td><td class="n">0.0%</td><td class="n">0</td><td class="n">4</td><td>Active</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="notes reveal" style="margin-top:30px;padding-left:18px;">
+      <li>Figures cover email outreach to UK lettings agencies only. LinkedIn and direct mail outreach are not included.</li>
+      <li>Owner replies are genuine human replies. Auto-replies and out-of-office messages are left out.</li>
+      <li>Interested owners are replies tagged as interested in a conversation about selling.</li>
+      <li>Campaign figures are a snapshot taken on 15 December 2026. Deal outcomes come from our own deal records.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <h2 class="display">Want deal flow like this?<br>Let's talk about your mandate.</h2>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:16px;">
+        <a class="btn filled" href="mailto:isaiah@mosesequitygroup.co.uk">isaiah@mosesequitygroup.co.uk</a>
+        <div style="display:flex;gap:20px;font-size:13px;color:var(--ink-dim);">
+          <a href="https://www.linkedin.com/in/isaiah-moses/" target="_blank" rel="noopener" style="transition:color .2s;">LinkedIn</a>
+          <a href="https://www.linkedin.com/company/108356276/" target="_blank" rel="noopener" style="transition:color .2s;">Company LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <div class="foot-brand"><div class="tile" style="width:22px;height:22px;font-size:11px;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700;">M</div> Moses Equity Group, London, United Kingdom</div>
+    <div class="foot-links">
+      <a href="mailto:isaiah@mosesequitygroup.co.uk">Email</a>
+      <a href="https://www.linkedin.com/in/isaiah-moses/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.linkedin.com/company/108356276/" target="_blank" rel="noopener">Company LinkedIn</a>
+      <a href="/index.html#process">Process</a>
+      <a href="/clients.html">Clients</a>
+      <a href="/track-record/">Track record</a>
+      <a href="/privacy.html">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
